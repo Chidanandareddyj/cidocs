@@ -1,0 +1,17 @@
+name: "CI Document Fix suggestions"
+description: "Analyze the document and provide fix suggestions"
+author: "Jonnala Chidananda Reddy"
+inputs:
+  github-token:
+    description: "GitHub token"
+    required: true
+  firecrawl-api-key:
+    description: "Firecrawl API key"
+    required: true
+  gemini-api-key:
+    description: "Gemini API key"
+    required: true
+
+runs:
+  using: "node20"
+  main: "dist/index.js"
